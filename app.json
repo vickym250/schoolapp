@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "myapp",
+    "name": "com.vtech250.myapp",
     "slug": "myapp",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -16,6 +16,8 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.vtech250.myapp",
+      "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -24,6 +26,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "c9cfa79a-e3a4-4fb9-94f3-ff2181aafadd"
+      }
+    },
+    "owner": "vtech250"
   }
 }

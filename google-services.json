@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "436336891260",
+    "project_id": "schooltest-b8ce2",
+    "storage_bucket": "schooltest-b8ce2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:436336891260:android:c30adc213c4ecb384300f9",
+        "android_client_info": {
+          "package_name": "com.vtech250.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAi5fjg2P5RijNzuyZnYXyUjLnAojouSfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
